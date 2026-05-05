@@ -1,0 +1,13 @@
+@OutboxDemo_HostAddress = http://localhost:5057
+
+#if (EnableOpenAPI)
+GET {{OutboxDemo_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+#endif
+
+GET {{OutboxDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
